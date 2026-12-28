@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "litematicablockfilter.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ChunkCacheSchematicMixin",
+		"ChunkSchematicMixin",
+		"EasyPlaceUtilsMixin",
+		"WorldUtilsMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

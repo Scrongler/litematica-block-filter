@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "litematica-block-filter",
+	"version": "${version}",
+	"name": "Litematica Block Filter",
+	"description": "Choose which block types of a Litematica schematic are rendered and used by easy place, and replace block types with others.",
+	"authors": [
+		"Scrongler"
+	],
+	"contact": {
+		"homepage": "https://github.com/Scrongler/litematica-block-filter",
+		"sources": "https://github.com/Scrongler/litematica-block-filter",
+		"issues": "https://github.com/Scrongler/litematica-block-filter/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/litematica-block-filter/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"litematicablockfilter.BlockFilter"
+		]
+	},
+	"mixins": [
+		"litematica-block-filter.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": ">=26.3 <26.4",
+		"litematica": ">=0.29.3 <0.30",
+		"malilib": ">=0.30.3- <0.31.0-"
+	}
+}
