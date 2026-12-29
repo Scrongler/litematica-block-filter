@@ -59,7 +59,7 @@ public final class HiddenBlocks
 		}
 	}
 
-	/** Called for every read of a schematic chunk, so that easy place skips hidden blocks. */
+	/** Called for every read of the schematic world or its chunks, so that easy place skips hidden blocks. */
 	public static BlockState filterEasyPlace(BlockState state)
 	{
 		return easyPlaceThread == Thread.currentThread() ? filter(state, state) : state;

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Fixed easy place still seeing hidden blocks when Lithium is installed, which made it refuse to place the blocks behind them.
+
 ## 1.0.0
 
 First public release, for Minecraft 26.3.

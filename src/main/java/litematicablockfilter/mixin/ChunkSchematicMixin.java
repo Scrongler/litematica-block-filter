@@ -15,7 +15,7 @@ import fi.dy.masa.litematica.world.ChunkSchematic;
 
 import litematicablockfilter.HiddenBlocks;
 
-/** Every schematic world read ends up here, including those of other easy place mods. */
+/** Reads of schematic chunks, including those of other easy place mods. WorldSchematicMixin covers the world itself. */
 @Mixin(ChunkSchematic.class)
 abstract class ChunkSchematicMixin extends LevelChunk
 {

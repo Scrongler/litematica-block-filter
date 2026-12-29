@@ -6,6 +6,7 @@
 		"ChunkCacheSchematicMixin",
 		"ChunkSchematicMixin",
 		"EasyPlaceUtilsMixin",
+		"WorldSchematicMixin",
 		"WorldUtilsMixin"
 	],
 	"injectors": {
